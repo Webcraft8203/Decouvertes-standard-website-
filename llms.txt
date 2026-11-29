@@ -1,6 +1,6 @@
 # Decouvertes Future Tech
 
-> Decouvertes Future Tech Private Limited is an Indian drone manufacturer and defence-technology company in Pune, Maharashtra, founded in 2023 and recognised by DPIIT (Startup India). It designs, builds and tests indigenous UAVs, ground-control software and field communication devices for defence, government, surveillance, mapping and industrial inspection.
+> Decouvertes Future Tech Private Limited is an Indian drone manufacturer and defence-technology company in Pune, Maharashtra, founded in 2023 and recognised by DPIIT (Startup India). It designs, builds and tests indigenous UAVs, ground-control software and field communication devices for defence, police, government, surveillance, mapping and industrial inspection. It sells directly to private companies, government departments and PSUs, defence and police forces, educational institutions and individual buyers across India, and is a Registered OEM on the Government e-Marketplace (GeM).
 
 ## Drones
 - [Vision Nano](https://www.decouvertes.in/products/vision-nano.html): 250 g nano surveillance drone, 20 MP camera, 5 km range, 25 min flight time
@@ -8,13 +8,24 @@
 - [Vision 2.0](https://www.decouvertes.in/products/vision-2.html): foldable surveillance quadcopter with PTZ camera, GPS-denied navigation and AI autonomy, 25 km range
 - [Vision 3.0](https://www.decouvertes.in/products/vision-3.html): VTOL fixed-wing UAV, 50 km range, 45 min endurance
 - [Vision 4.0](https://www.decouvertes.in/products/vision-4.html): X8 coaxial heavy-payload drone, 5 kg payload, 50 min flight time, 35 km range
+- [Vision 4.0 Lite](https://www.decouvertes.in/products/vision-4.html#vision-4-lite): longer-endurance Vision 4.0 variant, X950 frame, 60 min without payload, 25-30 min with 5 kg, 25 km telemetry
 - [Vision 4.0 product film](https://www.decouvertes.in/products/vision-4-product-film.html): one-minute film of the Vision 4.0
+- [Shell dropping system](https://www.decouvertes.in/products/payload-delivery-system.html): quick-release shell dropping system for Vision 2.0 and Vision 4.0, field-evaluated with the Indian Army
+- [Sandesh communication device](https://www.decouvertes.in/products/sandesh-device.html): encrypted mesh messaging for field teams with no mobile network
 - [All products](https://www.decouvertes.in/products/)
 
 ## Capabilities and software
+- [Defence drones](https://www.decouvertes.in/defence-drones.html): military and Army UAVs made in India, for surveillance, ISR, GPS-denied operations, artillery fire support and heavy payloads
+- [Police drones](https://www.decouvertes.in/police-drones.html): drones for police and law enforcement, for crowd monitoring, night surveillance, search and rescue and event overwatch
+- [Industrial drones](https://www.decouvertes.in/industrial-drones.html): inspection, survey and mapping drones for solar, power, telecom, mining and construction
+- [Buy drones in India](https://www.decouvertes.in/buy-drones-india.html): how to buy direct from the manufacturer; supplies industry, government and PSUs, defence, police, education and individual buyers; GeM for government
 - [Custom UAV development and drone manufacturing](https://www.decouvertes.in/custom-uav-development.html): custom UAV design, airframes, flight control, payload, navigation and communication integration
 - [Drone capabilities](https://www.decouvertes.in/solutions.html): surveillance, mapping, inspection, disaster response, GPS-denied navigation, DOAF, AI vision, swarm (Vision Nano, Vision 2.0), tethered (Vision 4.0) and training drones
 - [Software](https://www.decouvertes.in/software/): ground control station and companion apps
+- [Ground Control Station](https://www.decouvertes.in/software/gcs.html): Windows GCS for mission planning, live telemetry and payload control
+- [AI Vision App](https://www.decouvertes.in/software/ai-vision-app.html): on-device AI analysis of live and recorded drone footage (Android)
+- [T12 Drone App](https://www.decouvertes.in/software/t12-drone-app.html): companion app for the T12 transmitter with telemetry and video
+- [Sandesh App](https://www.decouvertes.in/software/sandesh-app.html): secure messaging app for the Sandesh device
 
 ## Problems we solve
 - [All problems](https://www.decouvertes.in/problems/)
@@ -53,3 +64,6 @@
 ## Company
 - [About](https://www.decouvertes.in/about.html)
 - [Contact](https://www.decouvertes.in/contact.html): info@decouvertes.in, +91 95611 03435
+- [Media and insights](https://www.decouvertes.in/blog.html): news, media coverage and engineering stories
+- [Gallery](https://www.decouvertes.in/gallery.html): workshop assembly, flight trials and field deployments
+- [Careers](https://www.decouvertes.in/careers/): open roles in Pune in drone engineering, integration, AI, embedded systems and business development

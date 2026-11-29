@@ -23,6 +23,13 @@ gallery.html          Field journal image grid
 blog.html             Media & Insights — articles listing
 contact.html          Contact details, direct-line tiles and map
 
+Buyer landing pages (SEO: one page per buyer search, linked from the footer and in-text)
+defence-drones.html     Defence / military / Army drones
+police-drones.html      Police and law-enforcement drones
+industrial-drones.html  Industrial inspection, survey and mapping drones
+buy-drones-india.html   How to buy, who we supply (hub for "buy drones in India")
+custom-uav-development.html   Custom UAV design and manufacturing
+
 products/             The Vision drone family + mission payload
   index.html            Hub — all 5 products, cards linking to each detail page
   vision-1.html          Vision 1.0 — first fielded platform

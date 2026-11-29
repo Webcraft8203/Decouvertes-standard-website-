@@ -688,7 +688,7 @@ a.hero__caption:hover{ color:var(--amber); }
    ============================================================= */
 .site-footer{ background:var(--grey); padding-block:64px 26px; }
 .footer__grid{ display:grid; grid-template-columns:1fr 1fr 1fr auto; gap:44px; }
-.footer__col h4{ font-size:.95rem; font-weight:700; color:var(--muted); margin-bottom:16px; }
+.footer__col h2, .footer__col h4{ font-size:.95rem; font-weight:700; color:var(--muted); margin-bottom:16px; }
 .footer__col li a{ color:#6c7175; font-size:.92rem; line-height:2.3; }
 .footer__col li a:hover{ color:var(--brand); }
 .footer__brand img{ width:215px; }
@@ -1203,6 +1203,7 @@ a.hero__caption:hover{ color:var(--amber); }
 .compare-row__bad span{ color:#c02b2b; }
 .compare-row__good{ color:var(--ink); font-weight:500; background:#f3faf6; }
 .compare-row__good span{ color:#16794b; }
+.compare--fit .compare-row__bad span{ color:var(--muted); }
 .flow{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; margin:0; padding:0; list-style:none; position:relative; }
 .flow__step{ position:relative; padding:22px; background:#fff; border:1px solid var(--line); border-radius:var(--r-card); }
 .flow__step + .flow__step::before{ content:""; position:absolute; left:-18px; top:39px; width:12px; height:12px; border-top:2px solid var(--brand); border-right:2px solid var(--brand); transform:rotate(45deg); }

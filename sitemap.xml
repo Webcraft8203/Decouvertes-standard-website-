@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.decouvertes.in/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/certificates/dpiit-recognition.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-treeline.webp</image:loc></image:image>
@@ -20,7 +20,6 @@
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-3.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/dropping-system-dark.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/sandesh-device.svg</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-clouds-2.webp</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://www.decouvertes.in/assets/videos/vision-4-product-film-poster.jpg</video:thumbnail_loc>
@@ -33,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/about.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/careers/team-photo.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-briefing.webp</image:loc></image:image>
@@ -45,9 +44,9 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.9</priority>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/airframe-bay.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-3-flight-valley.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-nano.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4.webp</image:loc></image:image>
@@ -55,6 +54,7 @@
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-3.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/dropping-system.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/sandesh-device.svg</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-4x3.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-1.html</loc>
@@ -65,14 +65,14 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-2.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/airframe-bay.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-2.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-3.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-3-flight.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-3-flight-clouds.webp</image:loc></image:image>
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-4.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/ground-setup-3.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4.webp</image:loc></image:image>
@@ -106,10 +106,11 @@
       <video:duration>60</video:duration>
       <video:publication_date>2026-10-07T00:00:00+05:30</video:publication_date>
     </video:video>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-poster.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-nano.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-sky-1.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-nano.webp</image:loc></image:image>
@@ -123,14 +124,14 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/payload-delivery-system.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/dropping-system-dark.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/dropping-system.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/solutions.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/airframe-bay.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-sky-1.webp</image:loc></image:image>
@@ -180,6 +181,21 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-briefing.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/vehicle-transport.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.decouvertes.in/industrial-drones.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/capabilities/industrial-inspection-bg.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/capabilities/survey-mapping.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.decouvertes.in/buy-drones-india.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-hangar-bg.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-3-flight.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-card.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/careers/</loc>
@@ -247,7 +263,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/contact.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/facility-walkthrough.webp</image:loc></image:image>
   </url>
@@ -285,7 +301,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/how-to-choose-a-surveillance-drone.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-2.webp</image:loc></image:image>
   </url>
@@ -309,22 +325,36 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/nano-drones-explained.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/news/dd-news-vision-nano.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/decouvertes-registered-oem-on-gem.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/news/gem-registered-oem.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/custom-uav-development.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.9</priority>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/airframe-bay.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/facility-walkthrough.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-photo-1-bg.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-field-wide.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.decouvertes.in/defence-drones.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-briefing-bg.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-hangar.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.decouvertes.in/police-drones.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/ground-setup-3-bg.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/</loc>
@@ -333,27 +363,27 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/gps-jamming.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/wide-area-surveillance.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/artillery-fire-correction.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/slow-land-surveys.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/risky-infrastructure-inspection.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -383,7 +413,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/imported-drone-dependence.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -393,22 +423,22 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/search-for-missing-persons.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/crowd-monitoring.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/solar-plant-inspection.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/power-line-inspection.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -433,7 +463,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/problems/government-drone-procurement.html</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
