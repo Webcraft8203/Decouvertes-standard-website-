@@ -55,6 +55,36 @@
   ],
   "redirects": [
     {
+      "source": "/software.html",
+      "destination": "/software/",
+      "statusCode": 301
+    },
+    {
+      "source": "/manufacturing",
+      "destination": "/custom-uav-development.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/vision-1-made-in-india-drone",
+      "destination": "/products/vision-1.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/:slug*",
+      "destination": "/blog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs",
+      "destination": "/blog.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/:page(about|contact|blog|gallery|solutions)",
+      "destination": "/:page.html",
+      "statusCode": 301
+    },
+    {
       "source": "/gps-jamming.html",
       "destination": "/problems/gps-jamming.html",
       "statusCode": 301
