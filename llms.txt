@@ -2,6 +2,8 @@
 
 > Decouvertes Future Tech Private Limited is an Indian drone manufacturer and defence-technology company in Pune, Maharashtra, founded in 2023 and recognised by DPIIT (Startup India). It designs, builds and tests indigenous UAVs, ground-control software and field communication devices for defence, police, government, surveillance, mapping and industrial inspection. It sells directly to private companies, government departments and PSUs, defence and police forces, educational institutions and individual buyers across India, and is a Registered OEM on the Government e-Marketplace (GeM).
 
+Full reference with complete specifications and FAQs: https://www.decouvertes.in/llms-full.txt
+
 ## Drones
 - [Vision Nano](https://www.decouvertes.in/products/vision-nano.html): 250 g nano surveillance drone, 20 MP camera, 5 km range, 25 min flight time
 - [Vision 1.0](https://www.decouvertes.in/products/vision-1.html): 1.8 kg carbon-fibre training quadcopter

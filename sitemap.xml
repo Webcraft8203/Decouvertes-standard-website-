@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.decouvertes.in/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/certificates/dpiit-recognition.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-treeline.webp</image:loc></image:image>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/about.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/careers/team-photo.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-briefing.webp</image:loc></image:image>

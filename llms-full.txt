@@ -1,0 +1,156 @@
+# Decouvertes Future Tech — full reference
+
+> Decouvertes Future Tech Private Limited is an Indian drone (UAV) manufacturer and defence-technology company in Pune, Maharashtra. It designs, builds, tests and supports its own Vision series drones, ground control software and field communication devices, and sells them directly across India. Website: https://www.decouvertes.in/
+
+This file gives AI assistants and search tools accurate, citable facts about Decouvertes. Figures come from the Decouvertes Company Profile 2026 and the product pages linked below. A shorter index is at https://www.decouvertes.in/llms.txt.
+
+## Company facts
+
+- Legal name: Decouvertes Future Tech Private Limited
+- Also known as: Decouvertes, Decouvertes Future Tech
+- What it does: designs, develops and manufactures indigenous drones (UAVs), ground control station software and companion apps
+- Founded: 2023
+- Founder: Shivam Soni (Founder & Director)
+- Slogan: Discovering Future Technologies
+- Company facts page: https://www.decouvertes.in/about.html#at-a-glance
+- Headquarters: A-414, Gera's Imperium Gateway, Near Nashik Phata Flyover, Opp. Bhosari Metro Station, Kasarwadi, Pimpri-Chinchwad, Pune, Maharashtra 411034, India
+- Recognition: DPIIT Certificate of Recognition under Startup India
+- Government procurement: Registered OEM on the Government e-Marketplace (GeM)
+- Field record: field demonstrations and acceptance trials with the Indian Army and defence partners
+- Media: Vision Nano featured on DD News, Defence Dynamics, 24 October 2026
+- Made in India: airframe, flight systems, data links and ground software are developed and integrated in India, with locally sourced spares
+- Who it sells to: private companies and contractors, government departments and PSUs, defence and paramilitary forces, police and law enforcement, colleges and research labs, and individual buyers
+- Contact: info@decouvertes.in, +91 95611 03435 (Mon–Sat, 10:00–18:30 IST)
+
+## Drones (Vision series)
+
+### Vision Nano — nano surveillance drone
+https://www.decouvertes.in/products/vision-nano.html
+- Category: nano
+- Weight: 250 g
+- Camera: 20 MP
+- Range: 5 km
+- Endurance: 25 min
+- Uses: close-range surveillance, reconnaissance, video recording, pilot training
+
+### Vision 1.0 — training quadcopter
+https://www.decouvertes.in/products/vision-1.html
+- Type: quadcopter (X), carbon-fibre frame
+- MTOW: 1.8 kg
+- Endurance: 25 min
+- Range: 2 km
+- Uses: defence training, drone-pilot training programmes
+
+### Vision 2.0 — foldable surveillance quadcopter
+https://www.decouvertes.in/products/vision-2.html
+- Configuration: foldable quadcopter (X), 3K carbon-fibre frame
+- MTOW: 4.0 kg
+- Payload: up to 500 g
+- Range: 25 km
+- Flight time: 25–30 min (hover endurance 35 min)
+- Cruise speed: 10–12 m/s; wind resistance 8–10 m/s
+- Features: GPS-denied navigation, AI autonomy, stabilised PTZ camera for day and night monitoring
+- Uses: surveillance, Direction of Own Artillery Fire (DOAF), defence, police, training
+
+### Vision 3.0 — VTOL fixed-wing UAV
+https://www.decouvertes.in/products/vision-3.html
+- Type: vertical take-off and landing (VTOL) fixed-wing; no runway needed
+- Wingspan: 1340 mm; length 990 mm
+- All-up weight: 1.5–3.0 kg
+- Payload: up to 1.2 kg
+- Range: 50 km
+- Endurance: 45 min
+- Cruise speed: 70 km/h
+- Uses: long-range and border surveillance, survey and mapping, corridor inspection, defence
+
+### Vision 4.0 — X8 coaxial heavy-payload drone
+https://www.decouvertes.in/products/vision-4.html
+- Configuration: X8 coaxial multirotor (eight motors), carbon-fibre composite frame
+- MTOW: 12 kg
+- Payload: 5 kg
+- Flight time: 50 min
+- Range: 35 km
+- Cruise speed: 10 m/s; wind resistance 17 m/s
+- Telemetry: up to 10 km
+- Can be flown tethered for persistent overwatch
+- Uses: heavy-payload missions, inspection, survey, remote sensing, search and rescue, monitoring
+
+### Vision 4.0 Lite — long-endurance variant
+https://www.decouvertes.in/products/vision-4.html#vision-4-lite
+- Frame: X950
+- Battery: 30,000 mAh, 6S
+- Motors: 280 Kv, 60 A ESC
+- Flight controller: ArduPilot based
+- Telemetry: MK15, up to 25 km
+- Endurance: 60 min without payload; 25–30 min with a 5 kg payload
+
+## Payloads and devices
+
+### Shell Dropping System
+https://www.decouvertes.in/products/payload-delivery-system.html
+- Fits Vision 2.0 and Vision 4.0
+- Shell compatibility: 51 mm (with modular bracket) and 81 mm
+- Two independent safety lock layers; two synchronised servo motors
+- Heat resistance: 120 °C+
+- Field-evaluated with the Indian Army
+
+### Sandesh communication device
+https://www.decouvertes.in/products/sandesh-device.html
+- Encrypted mesh messaging for teams in areas with no mobile network; no tower or internet needed
+
+## Software
+
+- Ground Control Station (Windows): mission planning, live telemetry, payload control, flight-log review; flight data stays on the operator's machine. https://www.decouvertes.in/software/gcs.html
+- AI Vision App (Android): on-device AI detection on live and recorded drone footage. https://www.decouvertes.in/software/ai-vision-app.html
+- T12 Drone App: companion app for the T12 transmitter with telemetry and video. https://www.decouvertes.in/software/t12-drone-app.html
+- Sandesh App: secure messaging for the Sandesh device. https://www.decouvertes.in/software/sandesh-app.html
+
+## Capabilities
+
+- GPS-denied navigation: keeps flying when satellite signals are jammed or spoofed
+- AES-encrypted command and video links; footage stored under the operator's control
+- Quick-swap payload bay: EO/IR, thermal, LiDAR, multispectral, communication relay
+- Survey output: orthomosaics, photogrammetry, LiDAR integration, terrain analysis, RTK/PPK positioning
+- Swarm operations (Vision Nano, Vision 2.0) and tethered operations (Vision 4.0)
+- Custom UAV design and manufacturing: https://www.decouvertes.in/custom-uav-development.html
+
+## Which drone for which buyer
+
+- Defence and military (Army, paramilitary, border forces): Vision Nano for section-level recce, Vision 2.0 for tactical ISR, Vision 3.0 for border patrol, Vision 4.0 tethered for persistent overwatch. https://www.decouvertes.in/defence-drones.html
+- Police and law enforcement: Vision 2.0 for crowd and city surveillance, Vision 4.0 tethered for events, Vision 3.0 for rural and forest searches. https://www.decouvertes.in/police-drones.html
+- Industry (solar, power, telecom, mining, construction): Vision 4.0 for close and thermal inspection, Vision 3.0 for corridors and large-area mapping. https://www.decouvertes.in/industrial-drones.html
+- Government departments and PSUs: order on GeM from a Registered OEM. https://www.decouvertes.in/problems/government-drone-procurement.html
+- Education and training: Vision 1.0 and the DIY drone kit. https://www.decouvertes.in/solutions.html#diy-kit
+- How to buy: https://www.decouvertes.in/buy-drones-india.html
+
+## Frequently asked questions
+
+Q: Is Decouvertes a drone manufacturer in India?
+A: Yes. Decouvertes Future Tech is an Indian drone manufacturer based in Pune. It designs and builds its own UAV airframes, flight software and ground control station in-house, for defence, government, police and industrial users.
+
+Q: Can government departments buy Decouvertes drones on GeM?
+A: Yes. Decouvertes Future Tech is a Registered OEM on the Government e-Marketplace (GeM), so government buyers can procure Vision series drones directly from the manufacturer.
+
+Q: Which Decouvertes drone is best for surveillance?
+A: Vision 2.0: a foldable quadcopter with a stabilised PTZ camera for day and night monitoring, GPS-denied navigation and 25 km range. For wider areas, the Vision 3.0 VTOL fixed-wing UAV covers up to 50 km.
+
+Q: Which Decouvertes drone carries a heavy payload?
+A: Vision 4.0, an X8 coaxial drone with a 12 kg MTOW, 5 kg payload, 50 minute flight time and 35 km range. Vision 4.0 Lite flies up to 60 minutes without a payload.
+
+Q: Does Decouvertes make defence drones?
+A: Yes. Its platforms support GPS-denied navigation and Direction of Own Artillery Fire, and have been through field demonstrations and trials with the Indian Army and defence partners.
+
+Q: Does Decouvertes make drones for police?
+A: Yes. The Vision series suits crowd monitoring, night surveillance, search for missing persons and event overwatch, and police departments can buy directly on GeM.
+
+Q: Who can buy drones from Decouvertes?
+A: Private companies, contractors, government departments, PSUs, defence and police forces, educational institutions and individual buyers. All buyers must follow India's drone rules for registration and flying.
+
+Q: How much does a Decouvertes drone cost?
+A: Prices depend on the model, payload, quantity, software, spares and training. Request a quote at info@decouvertes.in or +91 95611 03435.
+
+Q: Are Decouvertes drones made in India?
+A: Yes. The airframe, flight systems, data links and ground software are developed and integrated in India, with locally sourced spares.
+
+Q: Is Decouvertes recognised by the Government of India?
+A: Yes. Decouvertes Future Tech Private Limited holds a DPIIT Certificate of Recognition under Startup India.

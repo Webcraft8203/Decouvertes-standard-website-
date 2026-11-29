@@ -3,4 +3,21 @@ Allow: /
 Disallow: /assets/downloads/
 Allow: /assets/downloads/posters/
 
+# AI search and assistant crawlers are welcome
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+Allow: /
+Disallow: /assets/downloads/
+Allow: /assets/downloads/posters/
+
 Sitemap: https://www.decouvertes.in/sitemap.xml

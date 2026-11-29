@@ -1073,6 +1073,9 @@ a.hero__caption:hover{ color:var(--amber); }
 .spec-table th, .spec-table td{ text-align:left; padding:13px 0; border-bottom:1px solid var(--line); font-size:.92rem; vertical-align:top; }
 .spec-table th{ width:42%; color:var(--muted); font-weight:500; padding-right:16px; }
 .spec-table td{ color:var(--ink,#10161a); }
+.spec-table--facts{ max-width:920px; }
+.spec-table--facts th{ width:28%; }
+@media (max-width:600px){ .spec-table--facts th{ width:38%; } }
 .spec-note{ margin-top:14px; font-size:.8rem; color:var(--muted-2,#8a9298); }
 .spec-poster{ margin-top:20px; }
 
