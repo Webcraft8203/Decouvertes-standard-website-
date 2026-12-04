@@ -54,6 +54,7 @@ Full reference with complete specifications and FAQs: https://www.decouvertes.in
 - [Buying drones for government](https://www.decouvertes.in/problems/government-drone-procurement.html)
 
 ## Guides and news
+- [Vision 4.0 Lite night trials](https://www.decouvertes.in/vision-4-lite-night-trials.html): product news, Vision 4.0 Lite introduced with photos from its night trial flights (4 December 2026)
 - [Registered OEM on the Government e-Marketplace (GeM)](https://www.decouvertes.in/decouvertes-registered-oem-on-gem.html): Vision series drones available for direct government procurement
 - [How to choose a surveillance drone](https://www.decouvertes.in/how-to-choose-a-surveillance-drone.html)
 - [VTOL fixed-wing vs multirotor drones](https://www.decouvertes.in/vtol-vs-multirotor-drones.html)

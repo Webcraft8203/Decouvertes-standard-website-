@@ -83,6 +83,7 @@ https://www.decouvertes.in/products/vision-4-lite.html
 - Flight controller: ArduPilot based
 - Telemetry: MK15, up to 25 km
 - Endurance: 60 min without payload; 25–30 min with a 5 kg payload
+- Night trials (news, 4 December 2026): https://www.decouvertes.in/vision-4-lite-night-trials.html
 
 ## Payloads and devices
 
@@ -117,8 +118,8 @@ https://www.decouvertes.in/products/sandesh-device.html
 ## Which drone for which buyer
 
 - Defence and military (Army, paramilitary, border forces): Vision Nano for section-level recce, Vision 2.0 for tactical ISR, Vision 3.0 for border patrol, Vision 4.0 tethered for persistent overwatch. https://www.decouvertes.in/defence-drones.html
-- Police and law enforcement: Vision 2.0 for crowd and city surveillance, Vision 4.0 tethered for events, Vision 3.0 for rural and forest searches. https://www.decouvertes.in/police-drones.html
-- Industry (solar, power, telecom, mining, construction): Vision 4.0 for close and thermal inspection, Vision 3.0 for corridors and large-area mapping. https://www.decouvertes.in/industrial-drones.html
+- Police and law enforcement: Vision 2.0 for crowd and city surveillance, Vision 4.0 tethered for events, Vision 4.0 Lite for long patrols and night searches, Vision 3.0 for rural and forest searches. https://www.decouvertes.in/police-drones.html
+- Industry (solar, power, telecom, mining, construction): Vision 4.0 for close and thermal inspection, Vision 4.0 Lite for long inspection runs (up to 60 min), Vision 3.0 for corridors and large-area mapping. https://www.decouvertes.in/industrial-drones.html
 - Government departments and PSUs: order on GeM from a Registered OEM. https://www.decouvertes.in/problems/government-drone-procurement.html
 - Education and training: Vision 1.0 and the DIY drone kit. https://www.decouvertes.in/solutions.html#diy-kit
 - How to buy: https://www.decouvertes.in/buy-drones-india.html
