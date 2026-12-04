@@ -10,7 +10,7 @@ Full reference with complete specifications and FAQs: https://www.decouvertes.in
 - [Vision 2.0](https://www.decouvertes.in/products/vision-2.html): foldable surveillance quadcopter with PTZ camera, GPS-denied navigation and AI autonomy, 25 km range
 - [Vision 3.0](https://www.decouvertes.in/products/vision-3.html): VTOL fixed-wing UAV, 50 km range, 45 min endurance
 - [Vision 4.0](https://www.decouvertes.in/products/vision-4.html): X8 coaxial heavy-payload drone, 5 kg payload, 50 min flight time, 35 km range
-- [Vision 4.0 Lite](https://www.decouvertes.in/products/vision-4.html#vision-4-lite): longer-endurance Vision 4.0 variant, X950 frame, 60 min without payload, 25-30 min with 5 kg, 25 km telemetry
+- [Vision 4.0 Lite](https://www.decouvertes.in/products/vision-4-lite.html): longer-endurance Vision 4.0 variant, X950 frame, 60 min without payload, 25-30 min with 5 kg, 25 km telemetry
 - [Vision 4.0 product film](https://www.decouvertes.in/products/vision-4-product-film.html): one-minute film of the Vision 4.0
 - [Shell dropping system](https://www.decouvertes.in/products/payload-delivery-system.html): quick-release shell dropping system for Vision 2.0 and Vision 4.0, field-evaluated with the Indian Army
 - [Sandesh communication device](https://www.decouvertes.in/products/sandesh-device.html): encrypted mesh messaging for field teams with no mobile network

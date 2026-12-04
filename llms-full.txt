@@ -76,7 +76,7 @@ https://www.decouvertes.in/products/vision-4.html
 - Uses: heavy-payload missions, inspection, survey, remote sensing, search and rescue, monitoring
 
 ### Vision 4.0 Lite — long-endurance variant
-https://www.decouvertes.in/products/vision-4.html#vision-4-lite
+https://www.decouvertes.in/products/vision-4-lite.html
 - Frame: X950
 - Battery: 30,000 mAh, 6S
 - Motors: 280 Kv, 60 A ESC

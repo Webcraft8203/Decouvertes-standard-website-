@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-4.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/ground-setup-3.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4.webp</image:loc></image:image>
@@ -107,6 +107,18 @@
       <video:publication_date>2026-10-07T00:00:00+05:30</video:publication_date>
     </video:video>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-poster.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.decouvertes.in/products/vision-4-lite.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-wide.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-poster.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-05.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-nano.html</loc>
