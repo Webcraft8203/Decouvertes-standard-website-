@@ -103,7 +103,7 @@ https://www.decouvertes.in/products/sandesh-device.html
 
 - Ground Control Station (Windows): mission planning, live telemetry, payload control, flight-log review; flight data stays on the operator's machine. https://www.decouvertes.in/software/gcs.html
 - AI Vision App (Android): on-device AI detection on live and recorded drone footage. https://www.decouvertes.in/software/ai-vision-app.html
-- T12 Drone App: companion app for the T12 transmitter with telemetry and video. https://www.decouvertes.in/software/t12-drone-app.html
+- Deco View (T12 Drone App, Android): ground control app with live video and a flight HUD (USB video receiver), Bluetooth telemetry, arm/takeoff/land/RTL with confirmations, full vehicle data, 20 ArduPilot flight modes, motor test and calibration, a mission planner (waypoints, rally points, terrain check, Mission Planner .waypoints files), a flying-weather check, voice alerts and low-battery warnings. https://www.decouvertes.in/software/t12-drone-app.html User manual: https://www.decouvertes.in/assets/downloads/posters/deco-view-user-manual.pdf
 - Sandesh App: secure messaging for the Sandesh device. https://www.decouvertes.in/software/sandesh-app.html
 
 ## Capabilities

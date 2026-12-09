@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/about.html</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/careers/team-photo.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-briefing.webp</image:loc></image:image>
@@ -161,7 +161,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/software/</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/vision-desk.webp</image:loc></image:image>
   </url>
@@ -182,10 +182,12 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/software/t12-drone-app.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/ground-setup-3.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/airframe-driveway.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-flight-screen.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-map-view.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-weather.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-mission.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/software/sandesh-app.html</loc>

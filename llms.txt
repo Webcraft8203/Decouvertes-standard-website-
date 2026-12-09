@@ -26,7 +26,7 @@ Full reference with complete specifications and FAQs: https://www.decouvertes.in
 - [Software](https://www.decouvertes.in/software/): ground control station and companion apps
 - [Ground Control Station](https://www.decouvertes.in/software/gcs.html): Windows GCS for mission planning, live telemetry and payload control
 - [AI Vision App](https://www.decouvertes.in/software/ai-vision-app.html): on-device AI analysis of live and recorded drone footage (Android)
-- [T12 Drone App](https://www.decouvertes.in/software/t12-drone-app.html): companion app for the T12 transmitter with telemetry and video
+- [Deco View (T12 Drone App)](https://www.decouvertes.in/software/t12-drone-app.html): Android ground control app with live video and flight HUD, telemetry, 20 flight modes, mission planner, flying weather and voice alerts; APK download and [user manual](https://www.decouvertes.in/assets/downloads/posters/deco-view-user-manual.pdf)
 - [Sandesh App](https://www.decouvertes.in/software/sandesh-app.html): secure messaging app for the Sandesh device
 
 ## Problems we solve
