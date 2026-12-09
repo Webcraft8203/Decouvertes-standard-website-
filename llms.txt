@@ -27,6 +27,7 @@ Full reference with complete specifications and FAQs: https://www.decouvertes.in
 - [Ground Control Station](https://www.decouvertes.in/software/gcs.html): Windows GCS for mission planning, live telemetry and payload control
 - [AI Vision App](https://www.decouvertes.in/software/ai-vision-app.html): on-device AI analysis of live and recorded drone footage (Android)
 - [Deco View (T12 Drone App)](https://www.decouvertes.in/software/t12-drone-app.html): Android ground control app with live video and flight HUD, telemetry, 20 flight modes, mission planner, flying weather and voice alerts; APK download and [user manual](https://www.decouvertes.in/assets/downloads/posters/deco-view-user-manual.pdf)
+- [DECO MK15](https://www.decouvertes.in/software/deco-mk15-app.html): ground-station app for the SIYI MK15 hand controller: ArduPilot flight control, SkyDroid C12 Pro day/thermal gimbal control, mission/survey/fence planner, flight records and on-device AI (people, vehicle, face and crowd detection); APK download and [user manual](https://www.decouvertes.in/assets/downloads/posters/deco-mk15-user-manual.pdf)
 - [Sandesh App](https://www.decouvertes.in/software/sandesh-app.html): secure messaging app for the Sandesh device
 
 ## Problems we solve

@@ -190,6 +190,16 @@
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-mission.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://www.decouvertes.in/software/deco-mk15-app.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-mk15-fly-screen.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-mk15-ai-track.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-mk15-survey-grid.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-mk15-gimbal-modes.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-mk15-flight-data.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://www.decouvertes.in/software/sandesh-app.html</loc>
     <lastmod>2026-10-12</lastmod>
     <priority>0.6</priority>
