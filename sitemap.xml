@@ -110,8 +110,10 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/products/vision-4-lite.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-case.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/police-software-dashboard.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-wide.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-poster.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-01.webp</image:loc></image:image>
@@ -161,7 +163,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/software/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/vision-desk.webp</image:loc></image:image>
   </url>
@@ -188,6 +190,13 @@
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-map-view.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-weather.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-mission.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.decouvertes.in/software/police-software.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/police-software-dashboard.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/software/police-software-hq.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/software/deco-mk15-app.html</loc>
@@ -381,7 +390,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/police-drones.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.9</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/ground-setup-3-bg.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite.webp</image:loc></image:image>

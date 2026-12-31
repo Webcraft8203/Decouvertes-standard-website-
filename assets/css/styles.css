@@ -1431,6 +1431,20 @@ a.tile .problem-card__tag{ display:block; }
 @media (max-width:600px){ .tiles--4{ grid-template-columns:1fr; } }
 .callout__actions{ display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
 
+/* Vision 4.0 Lite police software */
+.police-sw{ display:grid; grid-template-columns:1fr 1fr; gap:28px; margin-top:32px; }
+.police-sw > div{ background:#fff; border:1px solid var(--line); border-radius:var(--r-card); padding:30px 28px; }
+.police-sw h3{ font-size:1.14rem; }
+.police-sw .feature-list{ margin-top:18px; }
+.police-sw .police-sw__safety{ background:#16191c; border-color:#16191c; }
+.police-sw__safety h3{ color:#fff; }
+.police-sw__safety .feature-list li{ color:#c9ccd0; }
+.police-sw__safety .feature-list strong{ color:#fff; }
+@media (max-width:820px){ .police-sw{ grid-template-columns:1fr; } }
+
+.police-sw-fig{ margin-top:36px; }
+.police-sw-fig img{ width:100%; height:auto; border-radius:var(--r-img); }
+
 /* Software hub with five apps */
 .apps-grid--5{ grid-template-columns:repeat(5,1fr); }
 @media (max-width:1200px){ .apps-grid--5{ grid-template-columns:repeat(3,1fr); } }
