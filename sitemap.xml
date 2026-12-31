@@ -168,15 +168,8 @@
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/vision-desk.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://www.decouvertes.in/software/gcs.html</loc>
-    <lastmod>2026-10-12</lastmod>
-    <priority>0.8</priority>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/vision-desk.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/ground-setup-1.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://www.decouvertes.in/software/ai-vision-app.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-treeline.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-sky-1.webp</image:loc></image:image>
@@ -254,13 +247,13 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/careers/embedded-developer.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/vision-desk.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/careers/business-developer.html</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/hero/hero-briefing.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/facility-walkthrough.webp</image:loc></image:image>

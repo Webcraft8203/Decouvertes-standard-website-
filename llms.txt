@@ -23,8 +23,7 @@ Full reference with complete specifications and FAQs: https://www.decouvertes.in
 - [Buy drones in India](https://www.decouvertes.in/buy-drones-india.html): how to buy direct from the manufacturer; supplies industry, government and PSUs, defence, police, education and individual buyers; GeM for government
 - [Custom UAV development and drone manufacturing](https://www.decouvertes.in/custom-uav-development.html): custom UAV design, airframes, flight control, payload, navigation and communication integration
 - [Drone capabilities](https://www.decouvertes.in/solutions.html): surveillance, mapping, inspection, disaster response, GPS-denied navigation, DOAF, AI vision, swarm (Vision Nano, Vision 2.0), tethered (Vision 4.0) and training drones
-- [Software](https://www.decouvertes.in/software/): ground control station and companion apps
-- [Ground Control Station](https://www.decouvertes.in/software/gcs.html): Windows GCS for mission planning, live telemetry and payload control
+- [Software](https://www.decouvertes.in/software/): ground control apps, police software and companion apps
 - [AI Vision App](https://www.decouvertes.in/software/ai-vision-app.html): on-device AI analysis of live and recorded drone footage (Android)
 - [Deco View (T12 Drone App)](https://www.decouvertes.in/software/t12-drone-app.html): Android ground control app with live video and flight HUD, telemetry, 20 flight modes, mission planner, flying weather and voice alerts; APK download and [user manual](https://www.decouvertes.in/assets/downloads/posters/deco-view-user-manual.pdf)
 - [Police Software](https://www.decouvertes.in/software/police-software.html): Decouvertes app for the Vision 4.0 Lite police drone: typed announcements spoken in Hindi, English and 20 Indian languages, sirens, live day/thermal/night video at HQ and on approved phones, evidence recording with SHA-256 fingerprints, end-to-end encrypted, 4G/5G

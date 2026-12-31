@@ -93,6 +93,16 @@
       "source": "/gps-jamming",
       "destination": "/problems/gps-jamming.html",
       "statusCode": 301
+    },
+    {
+      "source": "/software/gcs.html",
+      "destination": "/software/",
+      "statusCode": 301
+    },
+    {
+      "source": "/assets/downloads/DecouvertesGCS-Setup-0.3.0.exe",
+      "destination": "/software/",
+      "statusCode": 301
     }
   ]
 }
