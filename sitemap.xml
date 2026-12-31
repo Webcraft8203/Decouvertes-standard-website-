@@ -317,7 +317,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/blog.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -361,6 +361,13 @@
     <lastmod>2026-11-28</lastmod>
     <priority>0.7</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/news/dd-news-vision-nano.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.decouvertes.in/vision-4-lite-police-variant.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-case.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.decouvertes.in/assets/img/products/vision-4-lite-night-01.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.decouvertes.in/vision-4-lite-night-trials.html</loc>

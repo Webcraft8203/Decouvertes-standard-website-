@@ -85,6 +85,7 @@ https://www.decouvertes.in/products/vision-4-lite.html
 - Endurance: 60 min without payload; 25–30 min with a 5 kg payload
 - Police variant (https://www.decouvertes.in/products/vision-4-lite.html#police-variant): siren, red and blue police lights, a focus light for night searches and a loudspeaker (typed text spoken by the drone, ready-made police messages, sirens, pilot's live voice) in Hindi, English and 20 Indian languages. Police payload 0.5-2.5 kg, typical flight 36-37 min (30-40 min) with police payloads, about 25 km range. Loudspeaker controlled from the HQ app or an approved phone with STOP one tap away; lights switched from the pilot's remote.
 - Police software (Decouvertes, https://www.decouvertes.in/software/police-software.html): live day, thermal and night (IR) video at HQ and on approved phones; live flight data; announcements; recording with date, time and GPS stamps; works on 4G/5G with hotspot backup and data-saver mode. Safety: the software never flies the drone, the flight is unaffected if the link drops, end-to-end encrypted private network, only approved devices can send commands, SHA-256 fingerprinted recordings never auto-deleted, automatic recovery.
+- Police variant launch (news, 31 December 2026): https://www.decouvertes.in/vision-4-lite-police-variant.html
 - Night trials (news, 4 December 2026): https://www.decouvertes.in/vision-4-lite-night-trials.html
 
 ## Payloads and devices
