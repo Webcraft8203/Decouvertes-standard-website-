@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.decouvertes.in/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/certificates/dpiit-recognition.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/gallery/flight-treeline.webp</image:loc></image:image>
@@ -184,7 +184,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/software/t12-drone-app.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-flight-screen.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-view-map-view.webp</image:loc></image:image>
@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://www.decouvertes.in/software/deco-mk15-app.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <priority>0.6</priority>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-mk15-fly-screen.webp</image:loc></image:image>
     <image:image><image:loc>https://www.decouvertes.in/assets/img/software/deco-mk15-ai-track.webp</image:loc></image:image>
