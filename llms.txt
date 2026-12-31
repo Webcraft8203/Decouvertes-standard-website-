@@ -56,6 +56,7 @@ Full reference with complete specifications and FAQs: https://www.decouvertes.in
 - [Buying drones for government](https://www.decouvertes.in/problems/government-drone-procurement.html)
 
 ## Guides and news
+- [Hindustan Times feature](https://www.decouvertes.in/decouvertes-in-hindustan-times.html): in the news, Hindustan Times Startup Mantra profile of founder Shivam Soni, "Building drones that reach emergencies before responders" (19 December 2026); original: https://www.hindustantimes.com/cities/pune-news/startup-mantra-building-drones-that-reach-emergencies-before-responders-101797621867035.html
 - [Vision 4.0 Lite police variant](https://www.decouvertes.in/vision-4-lite-police-variant.html): product news, police variant with siren, police lights, focus light and a loudspeaker speaking typed messages in Hindi, English and 20 Indian languages, run from the Decouvertes police software (31 December 2026)
 - [Vision 4.0 Lite night trials](https://www.decouvertes.in/vision-4-lite-night-trials.html): product news, Vision 4.0 Lite introduced with photos from its night trial flights (4 December 2026)
 - [Registered OEM on the Government e-Marketplace (GeM)](https://www.decouvertes.in/decouvertes-registered-oem-on-gem.html): Vision series drones available for direct government procurement
